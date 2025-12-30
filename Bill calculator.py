@@ -1,0 +1,5 @@
+Bill=float(input("How much is the bill? Rs."))
+Tip=int(input("How much tip would you like to give :Rs."))
+Persons=int(input("How many persons are going to pay for the bill? "))
+pay = float(round((Bill + (Tip*Persons))/Persons,2))
+print(f"The amount each should pay = Rs. {pay}")
